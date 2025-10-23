@@ -1,0 +1,71 @@
+.hero {
+  background: linear-gradient(
+      to right,
+      rgba(0, 84, 179, 0.9),
+      rgba(0, 84, 179, 0.8)
+    ),
+    url('/images/hero-bg.jpg') center/cover no-repeat;
+  color: white;
+  padding: 60px 0;
+  text-align: center;
+}
+
+.hero__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.hero__title {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.hero__subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.searchForm {
+  background-color: white;
+  border-radius: 8px;
+  padding: 25px;
+  max-width: 900px;
+  margin: 0 auto;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: space-between;
+}
+
+.searchForm__input,
+.searchForm__select {
+  flex-grow: 1;
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+  min-width: 150px;
+}
+
+.searchForm__submit {
+  background-color: #ff6b35;
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  white-space: nowrap;
+
+  &:hover {
+    background-color: #e55a2b;
+  }
+}

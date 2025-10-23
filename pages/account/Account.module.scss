@@ -1,0 +1,196 @@
+.container {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 15px;
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  gap: 30px;
+
+  @media (max-width: 992px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* === Sidebar === */
+.sidebar {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+}
+
+.sidebarTitle {
+  font-size: 18px;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.sidebarMenu {
+  list-style: none;
+
+  li {
+    margin-bottom: 10px;
+
+    a {
+      display: block;
+      padding: 10px 15px;
+      border-radius: 4px;
+      transition: all 0.2s;
+      color: #555;
+      cursor: pointer;
+
+      &:hover,
+      &.active {
+        background-color: #f0f7ff;
+        color: #0054b3;
+      }
+    }
+  }
+}
+
+/* === Content === */
+.content {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  padding: 30px;
+}
+
+.pageTitle {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.requestCards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.requestCard {
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 20px;
+  transition: all 0.3s ease;
+
+  &:hover {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  }
+}
+
+.requestCardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.requestCardId {
+  font-size: 14px;
+  color: #888;
+}
+
+.requestCardDate {
+  font-size: 14px;
+  color: #888;
+}
+
+.requestCardTitle {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #0054b3;
+}
+
+.requestCardStatus {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+/* === Status colors === */
+.statusapproved {
+  background-color: #e8f5e9;
+  color: #4caf50;
+}
+
+.statusprocessing {
+  background-color: #fff8e1;
+  color: #ff9800;
+}
+
+.statusshipped {
+  background-color: #e3f2fd;
+  color: #2196f3;
+}
+
+.requestCardDetails {
+  margin-bottom: 15px;
+}
+
+.detailRow {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+/* === Buttons === */
+.btnPrimary {
+  background-color: #0054b3;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+
+  &:hover {
+    background-color: #004099;
+  }
+}
+
+.btnOutline {
+  border: 1px solid #0054b3;
+  background-color: transparent;
+  color: #0054b3;
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+
+  &:hover {
+    background-color: #f0f7ff;
+  }
+}
+
+.btnSuccess {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
+
+  &:hover {
+    background-color: #3d8b40;
+  }
+}
+
+.loading {
+  text-align: center;
+  font-size: 18px;
+  color: #666;
+  margin-top: 80px;
+}
+
+.cartGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}

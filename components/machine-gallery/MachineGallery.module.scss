@@ -1,0 +1,82 @@
+.embla {
+  max-width: 600px;
+  margin: 0 auto 40px;
+}
+
+.emblaViewport {
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.emblaContainer {
+  display: flex;
+}
+
+.emblaSlide {
+  flex: 0 0 100%;
+  min-width: 0;
+  position: relative;
+}
+
+.emblaSlideImg {
+  width: 100%;
+  height: 240px;
+  object-fit: contain;
+  background: #f8f9fa;
+  border: 1px solid #eee;
+  border-radius: 8px;
+}
+
+.emblaThumbs {
+  margin-top: 15px;
+}
+
+.emblaThumbsViewport {
+  overflow: hidden;
+}
+
+.emblaThumbsContainer {
+  display: flex;
+  gap: 10px;
+  padding-bottom: 10px;
+}
+
+.emblaThumb {
+  flex: 0 0 18%;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  padding: 0;
+
+  &:hover {
+    border-color: #0054b3;
+  }
+
+  &.isSelected {
+    border-color: #0054b3;
+    box-shadow: 0 0 0 2px rgba(0, 84, 179, 0.25);
+  }
+}
+
+.emblaThumbImg {
+  width: 100%;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+@media (max-width: 768px) {
+  .emblaSlideImg {
+    height: 300px;
+  }
+
+  .emblaThumb {
+    flex: 0 0 22%;
+  }
+
+  .emblaThumbImg {
+    height: 60px;
+  }
+}

@@ -1,0 +1,50 @@
+.toast {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #0054b3;
+  color: white;
+  padding: 12px 16px;
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  font-size: 14px;
+  font-weight: 500;
+  animation: fadeInOut 2.5s ease;
+  transition: transform 0.2s ease;
+}
+
+.icon {
+  font-size: 18px;
+}
+
+.text {
+  flex: 1;
+}
+
+/* Типы уведомлений */
+.success {
+  background-color: #28a745; // зелёный
+}
+
+.error {
+  background-color: #dc3545; // красный
+}
+
+.info {
+  background-color: #007bff; // синий
+}
+
+@keyframes fadeInOut {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  10%, 90% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+}
